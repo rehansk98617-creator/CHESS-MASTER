@@ -32,25 +32,8 @@ Chess_Homepage_YourName/
 └── README.md
 ```
 
-## How to run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/Chess_Homepage_YourName.git
-   cd Chess_Homepage_YourName
-   ```
-2. Open `index.html` in a browser, or serve the folder:
-   ```bash
-   python -m http.server 8000
-   ```
-   Then visit http://localhost:8000.
-
-No installation or build step is needed.
-
 ## Technologies
 - HTML5 semantic elements
 - CSS3: Flexbox, Grid, media queries, keyframe animations, hover transitions
 - Vanilla JavaScript: DOM manipulation, event listeners, form validation
 
-## Screenshots
-- `screenshots/desktop.png`
-- `screenshots/mobile.png`
