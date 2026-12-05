@@ -1,5 +1,4 @@
-// ChessMaster homepage scripts
-// ===== Toasts =====
+
 const toastContainer = document.getElementById("toastContainer");
 function showToast(message, type = "success") {
   const toast = document.createElement("div");
@@ -11,8 +10,6 @@ function showToast(message, type = "success") {
     setTimeout(() => toast.remove(), 400);
   }, 3000);
 }
-
-// ===== Mobile menu =====
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 function setMenu(open) {
@@ -23,7 +20,7 @@ function setMenu(open) {
 menuToggle.addEventListener("click", () => setMenu(!navMenu.classList.contains("open")));
 document.querySelectorAll(".nav-link").forEach(l => l.addEventListener("click", () => setMenu(false)));
 
-// Active link on scroll
+
 const sectionIds = ["play", "puzzles", "learn", "tournaments", "community"];
 window.addEventListener("scroll", () => {
   let current = "";
@@ -36,7 +33,6 @@ window.addEventListener("scroll", () => {
   });
 });
 
-// ===== Auth modal =====
 const modal = document.getElementById("authModal");
 const modalTitle = document.getElementById("modalTitle");
 const modalSubmit = document.getElementById("modalSubmit");
@@ -90,18 +86,18 @@ authForm.addEventListener("submit", e => {
   closeModal();
 });
 
-// ===== Play Now =====
+
 document.getElementById("playNowBtn").addEventListener("click", () => {
   showToast("♟ Searching for an opponent...");
   setTimeout(() => showToast("Match found! Good luck and have fun."), 1800);
 });
 
-// ===== Feature card buttons =====
+
 document.querySelectorAll(".card-link").forEach(btn => {
   btn.addEventListener("click", () => showToast(btn.dataset.msg));
 });
 
-// ===== Player counter animation =====
+
 const counterEl = document.getElementById("playerCount");
 const target = 124538;
 let count = 0;
@@ -112,5 +108,5 @@ const timer = setInterval(() => {
   if (count >= target) clearInterval(timer);
 }, 25);
 
-// ===== Footer year =====
+
 document.getElementById("year").textContent = new Date().getFullYear();
